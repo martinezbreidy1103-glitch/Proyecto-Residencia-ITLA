@@ -1,4 +1,4 @@
-🏢 Residencia Virtual
+*🏢 Residencia Virtual*
 
 ¿Este estudiante vive aquí? Ahora el sistema lo responde.
 
