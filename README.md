@@ -1,2 +1,87 @@
-# Proyecto-Residencia-ITLA
-Proyecto final de programacion1 
+🏢 Residencia Virtual
+
+¿Este estudiante vive aquí? Ahora el sistema lo responde.
+
+Programación 1 · Proyecto Final · Equipo 2 · Java Swing
+
+🎯 El problema
+
+En la entrada del edificio, los encargados no tenían forma rápida de saber si quien entraba era un estudiante de residencia o alguien externo. Sin un registro centralizado, el control dependía de la memoria y de la buena fe.
+
+💡 Nuestra solución
+
+Residencia Virtual es un programa de escritorio donde la administración registra a los estudiantes residentes y los ubica en un módulo y una habitación. Cuando alguien intenta entrar, basta con consultar el sistema para confirmar si pertenece o no a la residencia.
+
+Además del registro de estudiantes, el programa permite:
+
+🏗️ Configurar los módulos del edificio (cuántos por piso, para qué género y si están activos).
+🚨 Llevar el control de incidencias, con su estado y fechas de apertura y cierre.
+🔎 Buscar rápidamente estudiantes, módulos e incidencias desde cada pantalla.
+🖼️ Recorrido por el programa
+Paso	Pantalla	Qué se hace aquí
+1	Inicio de sesión	Entrar con usuario y contraseña, o crear una cuenta con Regístrate.
+2	Registro	Crear la cuenta con nombre, apellidos, teléfono, correo y contraseña.
+3	Estudiantes	Registrar, buscar, actualizar o eliminar estudiantes de residencia.
+4	Módulos	Definir cantidad por piso, género permitido y estado (activo/inactivo).
+5	Incidencias	Reportar y dar seguimiento a lo que ocurra en la residencia.
+<table> <tr> <td width="50%"><b>Inicio de sesión</b><br><img src="docs/img/login.png" alt="Inicio de sesión"></td> <td width="50%"><b>Registro de usuario</b><br><img src="docs/img/registro.png" alt="Registro de usuario"></td> </tr> <tr> <td><b>Estudiantes</b><br><img src="docs/img/estudiantes.png" alt="Estudiantes"></td> <td><b>Módulos</b><br><img src="docs/img/modulos.png" alt="Módulos"></td> </tr> <tr> <td colspan="2" align="center"><b>Incidencias</b><br><img src="docs/img/incidencias.png" alt="Incidencias" width="50%"></td> </tr> </table>
+
+Desde cualquier pantalla de gestión, el menú lateral lleva a Estudiante, Módulos, Incidencias o Salir.
+
+🗄️ Modelo de datos
+
+Las 11 tablas de la base de datos, agrupadas por lo que resuelven:
+
+🔐 Acceso al sistema
+
+Tabla	Para qué sirve
+Rol	Tipos de usuario.
+Usuario	Cuentas de quienes usan el programa.
+Telefono_Usuario	Teléfonos de cada usuario.
+
+🎓 Estudiantes
+
+Tabla	Para qué sirve
+Carrera	Carreras disponibles.
+Estudiante	Datos de cada residente.
+Telefono_Estudiante	Teléfonos de cada estudiante.
+
+🛏️ Alojamiento
+
+Tabla	Para qué sirve
+Modulo	Módulos del edificio (por piso, género y estado).
+Habitacion	Habitaciones del edificio.
+Asignacion_Habitacion	Qué estudiante ocupa qué habitación.
+Zona_Comun	Áreas compartidas de la residencia.
+
+📋 Seguimiento
+
+Tabla	Para qué sirve
+Incidencias	Reportes con estado, fecha de apertura y de cierre.
+▶️ Cómo ejecutarlo
+
+⚠️ Completar los datos marcados con ___ antes de publicar.
+
+Necesitas: Java ___ · Base de datos ___ · Driver JDBC ___ · IDE ___
+
+bash
+# 1. Clonar el proyecto
+git clone <URL-DEL-REPOSITORIO>
+Crea la base de datos y ejecuta el script de las 11 tablas.
+Ajusta la conexión (URL, usuario y contraseña) en la clase correspondiente.
+Agrega el driver JDBC a las librerías del proyecto.
+Ejecuta el proyecto empezando por la pantalla de inicio de sesión.
+👥 Quién hizo qué
+
+El trabajo se dividió en dos frentes:
+
+🗃️ Base de datos
+
+Wilkin Matos — 2026-1162
+Christopher Sosa — 2026-0199
+
+🎨 Parte gráfica
+
+Alondra Alcántara — 2026-0149
+Breidy Martínez — 2026-0189
+<div align="center"> <sub>Proyecto Final de Programación 1 · Equipo 2</sub> </div>
