@@ -19,7 +19,7 @@ Además del registro de estudiantes, el programa permite:
 🔎 Buscar rápidamente estudiantes, módulos e incidencias desde cada pantalla.
 🖼️ Recorrido por el programa
 
-================================================================================================================================
+=============================================================================================
 
  Qué se hace aquí
 1	Inicio de sesión	Entrar con usuario y contraseña, o crear una cuenta con Regístrate.
@@ -82,6 +82,8 @@ Crea la base de datos y ejecuta el script de las 11 tablas.
 Ajusta la conexión (URL, usuario y contraseña) en la clase correspondiente.
 Agrega el driver JDBC a las librerías del proyecto.
 Ejecuta el proyecto empezando por la pantalla de inicio de sesión.
+
+
 👥 Quién hizo qué
 
 El trabajo se dividió en dos frentes:
