@@ -37,8 +37,6 @@ Además del registro de estudiantes, el programa permite:
 5	Incidencias	Reportar y dar seguimiento a lo que ocurra en la residencia.
 <img width="902" height="882" alt="image" src="https://github.com/user-attachments/assets/b81fc5f3-049a-4fc0-b47b-5714843f608a" />
 
-<table> <tr> <td width="50%"><b>Inicio de sesión</b><br><img src="docs/img/login.png" alt="Inicio de sesión"></td> <td width="50%"><b>Registro de usuario</b><br><img src="docs/img/registro.png" alt="Registro de usuario"></td> </tr> <tr> <td><b>Estudiantes</b><br><img src="docs/img/estudiantes.png" alt="Estudiantes"></td> <td><b>Módulos</b><br><img src="docs/img/modulos.png" alt="Módulos"></td> </tr> <tr> <td colspan="2" align="center"><b>Incidencias</b><br><img src="docs/img/incidencias.png" alt="Incidencias" width="50%"></td> </tr> </table>
-
 Desde cualquier pantalla de gestión, el menú lateral lleva a Estudiante, Módulos, Incidencias o Salir.
 
 🗄️ Modelo de datos
